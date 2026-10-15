@@ -1,0 +1,13 @@
+# competition data and submissions must not be published (Kaggle rules)
+data/*
+!data/README.md
+outputs/
+*.csv
+*.npy
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.DS_Store
+kaggle.json
+.claude/

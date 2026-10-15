@@ -1,0 +1,5 @@
+# Optional: only for the TabM model in 02_final_pipeline.ipynb (set RUN_TABM = False to skip it).
+# torch is pinned to the version used on the author's machine; tabm was not installed there, so it is left unpinned.
+-r requirements.txt
+torch==2.14.1
+tabm
