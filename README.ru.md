@@ -1,5 +1,7 @@
 # Kaggle Playground S6E9: прогноз покупки электромобиля
 
+![Кто купит электромобиль?](docs/cover.ru.png)
+
 [English version](README.md)
 
 ## Задача
