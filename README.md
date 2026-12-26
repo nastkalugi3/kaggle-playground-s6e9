@@ -1,5 +1,7 @@
 # Kaggle Playground S6E9: predicting electric vehicle purchases
 
+![Who will buy an electric car?](docs/cover.png)
+
 [Русская версия](README.ru.md)
 
 ## Problem
